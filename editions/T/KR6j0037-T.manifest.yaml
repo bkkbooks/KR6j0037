@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0037/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0037/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂瑜伽略述三十七尊心要
+  identifiers:
+    krp: KR6j0037
+    cbeta: T18n0871
+    cbeta_old_id: T18n0871
+    authorityid: CA0001650
+    json_key: T0871
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0871.xml
+    old_id: T18n0871
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0037_000-T.yaml, hash: 'sha256:bb7e03dbe8ceb11be1961709f21ce633f19e1273752e69e05ce5e83d06d7702c'}
+  - {seq: 1, filename: KR6j0037_001-T.yaml, hash: 'sha256:38fc2d31c2579f0fcdf738c6d3b0b951af8346ef8ff2449e2b8f9348d3c718f4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0037_000-T.markers.yaml, hash: 'sha256:7338966657d7d73e2810fcbf408425ab5529774ac07309e9feb7c54969d6fb18'}
+  - {seq: 1, role: markers, filename: assets/KR6j0037_001-T.markers.yaml, hash: 'sha256:d8ebcfa0dde5d730f0cfd009513ef0d14f1cd0f2b35d9e013c47b5731653ab7d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0037_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7457
+  label: 金剛頂瑜伽略述三十七尊心要
+  type: juan
+  level: 1
+hash: sha256:6de02c22f9dff266dd0a9a264d15d0b475abb2543f4a0ab52f2ccbd9de45a598

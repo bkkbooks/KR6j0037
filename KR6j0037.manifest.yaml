@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0037_000.yaml, hash: 'sha256:bb7e03dbe8ceb11be1961709f21ce633f19e1273752e69e05ce5e83d06d7702c'}
-  - {seq: 1, filename: KR6j0037_001.yaml, hash: 'sha256:1607fd51fe4f13d39a03495a9384eba311bf1c68930e510ea19d205d52c2893b'}
+  - {seq: 1, filename: KR6j0037_001.yaml, hash: 'sha256:38fc2d31c2579f0fcdf738c6d3b0b951af8346ef8ff2449e2b8f9348d3c718f4'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0037_001.markers.yaml, hash: 'sha256:e2f3fe4955422876437cd6c4092b5481cad28af7c91481a8e9f66ffec69ea6c1'}
+  - {seq: 0, role: markers, filename: assets/KR6j0037_000.markers.yaml, hash: 'sha256:25de4f4cb3c1923f6aefaed9c843c30df971bb7353f177ffb1dea4e61bb57e3e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0037_001.markers.yaml, hash: 'sha256:68414eae3597916be5182ce4f4edbc0840308e740e051d0f5728cadefdd7b283'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 金剛頂瑜伽略述三十七尊心要
   type: juan
   level: 1
-hash: sha256:fff1bfea8c0d96c5af8b66eeb8f07d1084aa2a20a4a02c3340d02acea7c0a31a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f9c2faa0b5f172e2d674302e9433f06494a9be1c8e6bb234cb1cd628b89cbe17

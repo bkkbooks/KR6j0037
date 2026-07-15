@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0037/v1
 canonical_location: https://kanripo.org/bkk/KR6j0037/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛頂瑜伽略述三十七尊心要
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0037_000.yaml, hash: 'sha256:bb7e03dbe8ceb11be1961709f21ce633f19e1273752e69e05ce5e83d06d7702c'}
-  - {seq: 1, filename: KR6j0037_001.yaml, hash: 'sha256:38fc2d31c2579f0fcdf738c6d3b0b951af8346ef8ff2449e2b8f9348d3c718f4'}
+  - {seq: 1, filename: KR6j0037_001.yaml, hash: 'sha256:2c21298fca23e79c5ea2c50e0bfe86844c6a3f4d70a4eaf76bb493d257e80cba'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0037_000.markers.yaml, hash: 'sha256:25de4f4cb3c1923f6aefaed9c843c30df971bb7353f177ffb1dea4e61bb57e3e'}
-  - {seq: 1, role: markers, filename: assets/KR6j0037_001.markers.yaml, hash: 'sha256:68414eae3597916be5182ce4f4edbc0840308e740e051d0f5728cadefdd7b283'}
+  - {seq: 1, role: markers, filename: assets/KR6j0037_001.markers.yaml, hash: 'sha256:0678c6eff9d3a615a868f2370689e1c4b73168b3f092366a304f79fbdf901a70'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 金剛頂瑜伽略述三十七尊心要
   type: juan
   level: 1
-hash: sha256:f9c2faa0b5f172e2d674302e9433f06494a9be1c8e6bb234cb1cd628b89cbe17
+hash: sha256:1ee183e9013e5de05d8604da633cdb5aa144ccae18f082a1beadcd93d9fd9459
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
